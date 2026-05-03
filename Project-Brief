@@ -1,0 +1,60 @@
+Final Project Brief: Simple Café Website
+🧰 Tech Stack
+
+Keep it minimal and beginner-friendly:
+
+HTML → structure of the website
+CSS → styling and layout
+No JavaScript needed
+✨ Features (Max 3)
+Responsive Design
+Works on both mobile and desktop
+Menu Display
+Simple list of drinks and desserts with prices
+Contact Links
+WhatsApp link
+Email link
+📄 Sections (Single Page Website)
+Hero Section
+Café name
+Short tagline
+Background image
+About Section
+Short description of the café
+Menu Section
+List of items (e.g., coffee, desserts)
+Contact Section
+WhatsApp button
+Email link
+Footer
+Basic copyright text
+🛠️ Build Steps (2-Day Plan)
+🟢 Day 1: Structure First
+Create project files:
+index.html
+style.css
+Build all sections in HTML:
+Hero
+About
+Menu
+Contact
+Footer
+Add basic CSS:
+Fonts
+Colors
+Spacing
+🔵 Day 2: Styling & Polish
+Improve design:
+Add background image (Hero section)
+Style menu items
+Style buttons
+Make it responsive:
+Adjust layout for mobile using simple media queries
+Add contact links:
+WhatsApp (https://wa.me/...)
+Email (mailto:...)
+Final check:
+Fix spacing
+Replace placeholder text
+Test on phone and laptop
+
